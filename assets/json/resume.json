@@ -1,9 +1,150 @@
 {
   "basics": {
-    "name": "Oh Sehyeon",
-    "label": "Master's Student",
+    "name": "Sehyeon Oh",
+    "label": "Ph.D. Student",
     "image": "",
-    "email": "osehn@etri.re.kr",
-    "summary": "Efficient Computing"
-  }
+    "email": "osehn@jbnu.ac.kr",
+    "url": "https://osehyeon.github.io",
+    "summary": "Ph.D. student at the Efficient Computing Lab, Jeonbuk National University. I work on hardware accelerators, quantization, and system software for efficient deep learning inference.",
+    "location": {
+      "city": "Jeonju",
+      "countryCode": "KR"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "osehyeon",
+        "url": "https://github.com/osehyeon"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "osehyeon",
+        "url": "https://www.linkedin.com/in/osehyeon"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Jeonbuk National University",
+      "location": "Jeonju, South Korea",
+      "url": "https://eclab.jbnu.ac.kr",
+      "area": "Computer Science and Artificial Intelligence — Efficient Computing Lab (Advisor: Prof. Jemin Lee)",
+      "studyType": "Ph.D. Student",
+      "startDate": "2026-09-01"
+    },
+    {
+      "institution": "UST (University of Science and Technology), ETRI Campus",
+      "location": "Daejeon, South Korea",
+      "url": "https://www.ust.ac.kr",
+      "area": "Artificial Intelligence (GPA: 4.44/4.5)",
+      "studyType": "M.S.",
+      "startDate": "2024-03-01",
+      "endDate": "2026-02-28"
+    },
+    {
+      "institution": "Dong-Eui University",
+      "location": "Busan, South Korea",
+      "url": "https://www.deu.ac.kr",
+      "area": "Robot and Automation Engineering, Minor in Applied Software (GPA: 4.4/4.5)",
+      "studyType": "B.S.",
+      "startDate": "2018-03-01",
+      "endDate": "2024-02-28"
+    }
+  ],
+  "publications": [
+    {
+      "name": "QFlash: Bridging Quantization and Memory Efficiency in Vision Transformer Attention",
+      "publisher": "International Joint Conference on Artificial Intelligence (IJCAI), to appear",
+      "releaseDate": "2026-08-15",
+      "url": "https://arxiv.org/abs/2604.25306"
+    },
+    {
+      "name": "Luthier: Bridging Auto-Tuning and Vendor Libraries for Efficient Deep Learning Inference",
+      "publisher": "ACM Transactions on Embedded Computing Systems, Vol. 24, No. 5s (ESWEEK CASES 2025 journal track)",
+      "releaseDate": "2025-09-29",
+      "url": "https://dl.acm.org/doi/10.1145/3759916"
+    },
+    {
+      "name": "Work-in-Progress: I-FlashAttention: Fully Integer Fused Attention for Efficient Vision Transformers",
+      "publisher": "International Conference on Compilers, Architecture, and Synthesis for Embedded Systems (CASES)",
+      "releaseDate": "2025-09-30",
+      "url": "https://dl.acm.org/doi/10.1145/3742872.3757072"
+    },
+    {
+      "name": "TriPlanNet: Triangle Path Planning Network for A Variable Truss Robot with Deep Learning",
+      "publisher": "ICCV Workshops — 13th International Workshop on Assistive Computer Vision and Robotics (ACVR)",
+      "releaseDate": "2025-10-19",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025W/ACVR/html/Lee_TriPlanNet_Triangle_Path_Planning_Network_for_A_Variable_Truss_Robot_ICCVW_2025_paper.html"
+    },
+    {
+      "name": "Data Transmission Optimization for NPU System Scalability",
+      "publisher": "IEMEK Journal of Embedded Systems and Applications, Vol. 20, No. 3",
+      "releaseDate": "2025-06-30",
+      "url": "https://doi.org/10.14372/IEMEK.2025.20.3.125"
+    },
+    {
+      "name": "Optimizing Real-Time Object Detection in a Multi-Neural Processing Unit System",
+      "publisher": "MDPI Sensors, Vol. 25, No. 5",
+      "releaseDate": "2025-03-01",
+      "url": "https://www.mdpi.com/1424-8220/25/5/1376"
+    },
+    {
+      "name": "Optimizing Real-Time Object Detection in a Multi NPU System with Double Buffering and Queue-Based Processing",
+      "publisher": "The 1st International Conference on Artificial Intelligence Computing and Systems (AICompS)",
+      "releaseDate": "2024-12-16",
+      "url": "https://eclab.jbnu.ac.kr/assets/pdf/aicomps_oh.pdf"
+    },
+    {
+      "name": "PCIe-Based Multi-NPU Data Transmission Optimization",
+      "publisher": "IEMEK Autumn Conference",
+      "releaseDate": "2024-11-14",
+      "url": "https://eclab.jbnu.ac.kr/assets/pdf/dc34.pdf"
+    }
+  ],
+  "awards": [
+    {
+      "title": "UST Research Paper Award",
+      "date": "2025-12-23",
+      "awarder": "UST (University of Science and Technology)",
+      "summary": "ETRI campus representative student, UST Research Paper Award 2025."
+    },
+    {
+      "title": "WoonDang Student Paper Award",
+      "date": "2025",
+      "awarder": "KIPS (Korea Information Processing Society)",
+      "summary": "WoonDang Academic Award Ceremony 2025."
+    },
+    {
+      "title": "Encouragement Award",
+      "date": "2025",
+      "awarder": "ISE",
+      "summary": "ARX/RVX-Based AI Semiconductor Design Competition."
+    },
+    {
+      "title": "Distinguished Paper Award",
+      "date": "2024-12-18",
+      "awarder": "AICompS 2024",
+      "summary": "For the paper that was later invited for extension in MDPI Sensors."
+    },
+    {
+      "title": "Distinguished Paper Award",
+      "date": "2024-11-14",
+      "awarder": "IEMEK Autumn Conference 2024",
+      "summary": "PCIe-Based Multi-NPU Data Transmission Optimization."
+    }
+  ],
+  "interests": [
+    {
+      "name": "Hardware Accelerators",
+      "keywords": ["NPU systems", "GPU kernels", "AI semiconductors"]
+    },
+    {
+      "name": "Quantization",
+      "keywords": ["Integer-only inference", "Fused attention", "Vision Transformers"]
+    },
+    {
+      "name": "System Software",
+      "keywords": ["Deep learning compilers", "Runtime optimization", "Triton"]
+    }
+  ]
 }

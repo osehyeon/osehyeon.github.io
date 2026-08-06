@@ -2,5 +2,5 @@
 title: blog
 layout: default
 permalink: /blog/
-nav: true
+nav: false # hidden until there are real posts
 ---

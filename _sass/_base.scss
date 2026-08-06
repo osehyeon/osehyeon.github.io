@@ -697,6 +697,10 @@ footer.sticky-bottom {
 .publications {
   margin-top: 2rem;
 
+  em {
+    font-style: normal; // venue names upright instead of italic
+  }
+
   h1 {
     color: var(--global-theme-color);
     font-size: 2rem;

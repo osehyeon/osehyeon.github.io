@@ -1,9 +1,21 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"IJCAI":
+  url: https://www.ijcai.org
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"ACM TECS":
+  url: https://dl.acm.org/journal/tecs
 
-"Vision":
-  color: "#009f36"
+"CASES":
+  url: https://esweek.org
+
+"ICCVW":
+  url: https://openaccess.thecvf.com
+
+"Sensors":
+  url: https://www.mdpi.com/journal/sensors
+
+"IEMEK JESA":
+  url: https://www.iemek.org
+
+"IEMEK":
+  url: https://www.iemek.org
