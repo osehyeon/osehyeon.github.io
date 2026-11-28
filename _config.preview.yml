@@ -1,0 +1,3 @@
+# Local preview only (bin/preview.sh). Production builds on GitHub Actions ignore this file.
+imagemagick:
+  enabled: false
