@@ -9,7 +9,7 @@ profile:
   image: osehyeon.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Dept. of Computer Science and AI</p>
+    <p>Division of Electronics and Information Engineering</p>
     <p>Jeonbuk National University</p>
     <p>Jeonju, South Korea</p>
 
