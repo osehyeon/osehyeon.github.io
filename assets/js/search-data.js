@@ -23,7 +23,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{
+        },{id: "news-presented-qflash-as-an-oral-talk-at-ijcai-ecai-2026-in-bremen",
+          title: 'Presented QFlash as an oral talk at IJCAI-ECAI 2026 in Bremen.',
+          description: "",
+          section: "News",},{id: "news-started-the-ph-d-program-at-jeonbuk-national-university-advised-by-prof-jemin-lee",
+          title: 'Started the Ph.D. program at Jeonbuk National University, advised by Prof. Jemin Lee....',
+          description: "",
+          section: "News",},{id: "news-team-eclab-won-1st-place-in-the-micro-2026-moa-npu-model-optimization-competition-sgais-and-furiosaai",
+          title: 'Team ECLAB won 1st place in the MICRO 2026 MOA NPU Model Optimization...',
+          description: "",
+          section: "News",},{id: "news-received-the-best-paper-presentation-award-at-the-iemek-autumn-conference-2026",
+          title: 'Received the Best Paper Presentation Award at the IEMEK Autumn Conference 2026.',
+          description: "",
+          section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
